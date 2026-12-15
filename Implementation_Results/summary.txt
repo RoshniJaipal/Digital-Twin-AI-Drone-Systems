@@ -1,0 +1,2 @@
+Input rows: 27462; valid selected records: 15441; median RTT (source units): 11.871; mean loss (source units): 4.961.
+Historical wireless network measurements; not drone telemetry. Descriptive analysis only; no swarm control or flight validation.

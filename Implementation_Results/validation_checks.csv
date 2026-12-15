@@ -1,0 +1,5 @@
+Check,Records tested,Records passing,Status
+Nonnegative recorded loss,15441,15441,PASS
+Finite nonnegative RTT,15441,15441,PASS
+Finite nonnegative RTT deviation,15441,15441,PASS
+Parseable timestamps,15441,15441,PASS
